@@ -29,7 +29,7 @@ The DPX Compliance Oracle runs three compliance layers before every institutiona
 | [Stability Oracle](https://github.com/untitledfinancial/dpx-stability-oracle) | `stability.untitledfinancial.com` | FX rates · peg defense signals |
 | [ESG Oracle](https://github.com/untitledfinancial/dpx-esg-oracle) | `esg.untitledfinancial.com` | ESG scores → settlement fees |
 | **Compliance Oracle** | `compliance.untitledfinancial.com` | VoP · FATF R16 · AML |
-| [DPX MCP Server](https://github.com/untitledfinancial/dpx-mcp) | `mcp.untitledfinancial.com` | 13 MCP tools for AI agents |
+| [DPX MCP Server](https://github.com/untitledfinancial/dpx-mcp) | `mcp.untitledfinancial.com` | 83 MCP tools for AI agents |
 | [Intelligence API](https://github.com/untitledfinancial/dpx-intelligence-api) | `intelligence.untitledfinancial.com` | Pay-per-call intelligence endpoints |
 
 The Compliance Oracle is called automatically on every payment processed through the DPX settlement rail. Institutions do not need to integrate it directly.
